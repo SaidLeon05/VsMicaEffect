@@ -23,4 +23,7 @@
 		<Reference Include="System.Xaml" />
 		<Reference Include="System.ComponentModel.Composition" />
 	</ItemGroup>
+	<ItemGroup>
+		<VSCTCompile Include="VsMicaEffectPackage.vsct" ResourceName="Menus.ctmenu" />
+	</ItemGroup>
 </Project>

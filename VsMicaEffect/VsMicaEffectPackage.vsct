@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommandTable xmlns="http://schemas.microsoft.com/VisualStudio/2005-10-18/CommandTable">
+  <Extern href="stdidcmd.h" />
+  <Extern href="vsshlids.h" />
+
+  <Commands package="guidVsMicaPackage">
+    <Groups>
+      <Group guid="guidVsMicaCmdSet" id="MicaGroup" priority="0x0600">
+        <Parent guid="guidSHLMainMenu" id="IDM_VS_MENU_TOOLS" />
+      </Group>
+    </Groups>
+
+    <Buttons>
+      <Button guid="guidVsMicaCmdSet" id="cmdToggleMica" priority="0x0100" type="Button">
+        <Parent guid="guidVsMicaCmdSet" id="MicaGroup" />
+        <Strings>
+          <ButtonText>Alternar Mica</ButtonText>
+        </Strings>
+      </Button>
+    </Buttons>
+  </Commands>
+
+  <Symbols>
+    <GuidSymbol name="guidVsMicaPackage" value="{b1b0bd43-83e2-4f79-aa08-74d99c4c692e}" />
+    <GuidSymbol name="guidVsMicaCmdSet" value="{6f1c2a9e-3b7d-4c55-9a1e-2d8f4b6c7e31}">
+      <IDSymbol name="MicaGroup" value="0x1020" />
+      <IDSymbol name="cmdToggleMica" value="0x0100" />
+    </GuidSymbol>
+  </Symbols>
+</CommandTable>
