@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Build
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm64/
+
+# VSIX empaquetado
+*.vsix
+
+# NuGet
+packages/
+*.nupkg
+project.assets.json
+*.nuget.props
+*.nuget.targets
+
+# Logs y temporales
+*.log
+*.tmp
+TestResults/
